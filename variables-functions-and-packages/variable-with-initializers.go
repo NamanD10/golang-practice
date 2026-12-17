@@ -2,6 +2,7 @@ package main
 
 import "fmt"
 
+// initialisers used with var keyword can implicitly
 var i, j = 1, 2
 
 func main() {
