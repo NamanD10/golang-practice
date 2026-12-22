@@ -8,6 +8,10 @@ type Vertex struct {
 	Y int
 }
 
+//A struct field can be accessed using the . operator
 func main() {
-	fmt.Println(Vertex{1, 2})
+	v:= Vertex{1, 2}
+	fmt.Println(v.X)
+	v.X = 3
+	fmt.Println(v.X)
 }
